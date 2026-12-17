@@ -1,0 +1,3 @@
+# Dependencies are intentionally not pinned yet.
+# The uploaded research paper does not specify the exact software environment.
+# Add tested package names and versions after the original source code is available.
